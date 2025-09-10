@@ -1,0 +1,203 @@
+/* Full yellow background */
+body {
+  margin: 0;
+  padding: 0;
+}
+.background-section{
+  height: 100vh;
+  background-image: url("https://i.pinimg.com/1200x/10/31/5c/10315c55c34701303bfdfce18dd6cde4.jpg");
+  /*
+  background-image: linear-gradient(
+    to bottom right,
+    #E9D71B,
+    #C7C51B 20%,
+    #A49828 40%,
+    #31553B 70%,
+    #12140F 100%
+  );*/
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  background-size: cover;
+  padding: 24px;
+}
+
+
+/* Center container */
+.heading-element {
+    font-family: 'Brush Script MT', cursive;
+
+}
+
+.main-element {
+  font-size: 90px;
+  letter-spacing: 5px;
+  margin-bottom: 40px;
+  /* Gradient text */
+  background-image: linear-gradient(
+    135deg,
+    #fb7c04 0%,
+    #E9D71B 30%,
+    #31553B 80%,
+    #12140F 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  /* 3D shadow */
+  text-shadow:
+    2px 2px 0px rgba(0, 0, 0, 0.6),
+    4px 4px 6px rgba(0, 0, 0, 0.8);
+}
+/* Search box styling like Google */
+.search-box {
+  display: flex;
+  align-items: center;
+  background: #2a2a2a;
+  border-radius: 25px;
+  padding: 8px 12px;
+  width: 420px;
+  box-shadow: inset 0 1px 2px rgba(255,255,255,0.1),
+              0 2px 6px rgba(0,0,0,0.5);
+  background-image: linear-gradient(
+      135deg,
+      #fb7c04 0%,
+      #E9D71B 20%,
+      #31553B 70%,
+      #12140F 100%
+    );
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 8px;
+  font-size: 15px;
+  font-style: Italic;
+  color: Black;
+  background: transparent;
+}
+
+/* Placeholder style */
+.search-box input::placeholder {
+  color: Black;
+}
+
+.search-btn,
+    .mic-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+.search-btn svg,
+    .mic-btn svg {
+      width: 18px;
+      height: 20px;
+      color: white;
+      transition: 0.3s;
+    }
+
+.search-btn:hover svg,
+    .mic-btn:hover svg {
+      color: green;
+    }
+
+/* Background style for Heisenberg mode */
+.section-2 {
+    color: #fff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 50px;
+    margin: 0;
+    min-height: 100vh;
+    background-image: linear-gradient(
+        to bottom right,
+        #E9D71B,
+        #C7C51B 20%,
+        #A49828 40%,
+        #31553B 70%,
+        #12140F 100%
+      );
+}
+
+/* Image styling */
+.section2-img {
+    width: 400px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+    animation: fadeIn 2s ease-in-out forwards;
+    opacity: 0;
+
+}
+
+/* Message styling */
+.section2-message {
+    margin-top: 20px;
+    font-size: 4.5em;
+    animation: fadeIn 2.5s ease-in-out forwards;
+    opacity: 0;
+    background-image: linear-gradient(
+        135deg,
+        #fb7c04 0%,
+        #E9D71B 30%,
+        #31553B 80%,
+        #12140F 100%
+      );
+      -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        color: transparent;
+        /* 3D shadow */
+        text-shadow:
+          2px 2px 0px rgba(0, 0, 0, 0.6),
+          4px 4px 6px rgba(0, 0, 0, 0.8);
+    font-family: 'Brush Script MT', cursive;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+/* Add this at the bottom of your CSS */
+
+@media (max-width: 768px) {
+  .background-section {
+    padding: 16px;
+    justify-content: center;
+    align-items: center;
+    background-position: center;
+  }
+
+  .main-element {
+    font-size: 48px;
+    letter-spacing: 2px;
+    text-align: center;
+  }
+
+  .search-box {
+    width: 90%;
+    flex-direction: row;
+    padding: 6px 10px;
+  }
+
+  .search-box input {
+    font-size: 14px;
+  }
+
+  .section2-img {
+    width: 80%;
+  }
+
+  .section2-message {
+    font-size: 2.5em;
+  }
+}
